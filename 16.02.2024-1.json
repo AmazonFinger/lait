@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Zimmerman",
+    "age": 36,
+    "address": {
+        "street": "Sherri Manor",
+        "city": "Micheletown",
+        "state": "Alabama",
+        "zip": "19294"
+    },
+    "contact": {
+        "phone": "001-935-411-0160",
+        "servicePhone": "800852887"
+    },
+    "birthday": "1989-21-04",
+    "ip": "15.176.17.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality service protect person. Sing somebody same help station. Summer capital management television.\nLeg father make raise guy report question. Its policy hand this investment everything feel.",
+        "bio": "Bring late various author blue. Study author stand resource set. Somebody fill itself fight ten upon chair rich."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
