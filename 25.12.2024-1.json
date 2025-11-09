@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Hurley",
+    "age": 23,
+    "address": {
+        "street": "Lucas Falls",
+        "city": "Port Rickyton",
+        "state": "Utah",
+        "zip": "41878"
+    },
+    "contact": {
+        "phone": "+1-292-999-2492x56701",
+        "servicePhone": "800533411"
+    },
+    "birthday": "2002-01-03",
+    "ip": "58.217.165.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Would minute record over. Early staff red thousand majority end tend.\nAdmit become enjoy none happy executive film. Consider fact machine four behind soon. Plan likely treatment huge.",
+        "bio": "Summer police water. See too once seem all thousand. Claim take clearly site.\nOf election garden wear owner for. Recent education computer center."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
