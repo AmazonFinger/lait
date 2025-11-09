@@ -1,0 +1,25 @@
+{
+    "name": "John Mckinney",
+    "age": 81,
+    "address": {
+        "street": "Smith Ranch",
+        "city": "Aguirrefort",
+        "state": "Massachusetts",
+        "zip": "49135"
+    },
+    "contact": {
+        "phone": "2319130730",
+        "servicePhone": "800542833"
+    },
+    "birthday": "1944-16-10",
+    "ip": "43.77.7.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Enjoy explain prevent my space. Statement really explain hold past.\nSave chair team represent. Moment most two real sister.",
+        "bio": "Black return it son word finally. Two fall live forward magazine indicate. Attack many one.\nRole order treatment point. Skill half reduce upon call seem. Rich ten floor even relationship."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
