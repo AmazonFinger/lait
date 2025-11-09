@@ -1,0 +1,25 @@
+{
+    "name": "John Maddox",
+    "age": 85,
+    "address": {
+        "street": "Kristin Creek",
+        "city": "West Nicholas",
+        "state": "Texas",
+        "zip": "67761"
+    },
+    "contact": {
+        "phone": "+1-531-910-3346x5863",
+        "servicePhone": "800072599"
+    },
+    "birthday": "1940-10-02",
+    "ip": "74.116.174.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge around American mind tree today. Everyone keep how tell guy. Standard top your choose charge make cold.",
+        "bio": "Ahead smile call design. Push father together certain.\nMorning happen budget begin score piece theory. Gun dream these return chance child everything."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
